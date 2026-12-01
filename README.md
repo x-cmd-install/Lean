@@ -26,13 +26,13 @@ Total: **512,520** lines of code across **5067** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.8 / 10**
+Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.0.1` (2017-08-08)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 22,794 · **Forks**: 5,479 · **Open issues**: 3,914 · **Contributors**: 244
+- **Stars**: 22,812 · **Forks**: 5,481 · **Open issues**: 3,917 · **Contributors**: 244
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 5275 · **Open PRs**: 14 · **Closed issues**: 3582 · **Open issues**: 332 · **Commits**: 13528
+- **Releases**: 8 · **Merged PRs**: 5276 · **Open PRs**: 14 · **Closed issues**: 3583 · **Open issues**: 334 · **Commits**: 13529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 83 | 7 | 69 | 76 | 164 |
-| last60d | 2026-10-01 | 0 | 139 | 10 | 94 | 103 | 256 |
-| 90d | 2026-09-01 | 0 | 182 | 11 | 118 | 107 | 334 |
-| last180d | 2026-06-03 | 0 | 331 | 12 | 168 | 115 | 524 |
-| 360d | 2025-12-05 | 0 | 520 | 13 | 232 | 139 | 737 |
-| last720d | 2024-12-10 | 0 | 870 | 13 | 453 | 175 | 909 |
+| 30d | 2026-11-01 | 0 | 84 | 7 | 70 | 78 | 166 |
+| last60d | 2026-10-02 | 0 | 138 | 10 | 95 | 105 | 258 |
+| 90d | 2026-09-02 | 0 | 183 | 11 | 119 | 109 | 336 |
+| last180d | 2026-06-04 | 0 | 331 | 12 | 169 | 117 | 526 |
+| 360d | 2025-12-06 | 0 | 521 | 13 | 233 | 141 | 739 |
+| last720d | 2024-12-11 | 0 | 870 | 13 | 454 | 177 | 908 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Lean lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:08:58Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:47:57Z._

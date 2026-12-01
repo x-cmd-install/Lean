@@ -26,13 +26,13 @@ x install Lean
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.8 / 10**
+总评分: **4.2 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -43,26 +43,26 @@ x install Lean
 ## 发布
 
 - **最新版本**: `v2.4.0.1` (2017-08-08)
-- **最近提交**: 2026-11-27
+- **最近提交**: 2026-12-01
 
 ## 流行度
 
-- **Star**: 22,794 · **Fork**: 5,479 · **开放 issue**: 3,914 · **贡献者**: 244
+- **Star**: 22,812 · **Fork**: 5,481 · **开放 issue**: 3,917 · **贡献者**: 244
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 5275 · **开放 PR**: 14 · **已关闭 issue**: 3582 · **开放 issue**: 332 · **提交数**: 13528
+- **发布数**: 8 · **已合并 PR**: 5276 · **开放 PR**: 14 · **已关闭 issue**: 3583 · **开放 issue**: 334 · **提交数**: 13529
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 83 | 7 | 69 | 76 | 164 |
-| last60d | 2026-10-01 | 0 | 139 | 10 | 94 | 103 | 256 |
-| 90d | 2026-09-01 | 0 | 182 | 11 | 118 | 107 | 334 |
-| last180d | 2026-06-03 | 0 | 331 | 12 | 168 | 115 | 524 |
-| 360d | 2025-12-05 | 0 | 520 | 13 | 232 | 139 | 737 |
-| last720d | 2024-12-10 | 0 | 870 | 13 | 453 | 175 | 909 |
+| 30d | 2026-11-01 | 0 | 84 | 7 | 70 | 78 | 166 |
+| last60d | 2026-10-02 | 0 | 138 | 10 | 95 | 105 | 258 |
+| 90d | 2026-09-02 | 0 | 183 | 11 | 119 | 109 | 336 |
+| last180d | 2026-06-04 | 0 | 331 | 12 | 169 | 117 | 526 |
+| 360d | 2025-12-06 | 0 | 521 | 13 | 233 | 141 | 739 |
+| last720d | 2024-12-11 | 0 | 870 | 13 | 454 | 177 | 908 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ Lean 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:08:59Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:47:58Z._
