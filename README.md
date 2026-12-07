@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,895 · **Forks**: 5,495 · **Open issues**: 3,926 · **Contributors**: 244
+- **Stars**: 22,924 · **Forks**: 5,501 · **Open issues**: 3,928 · **Contributors**: 244
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 5285 · **Open PRs**: 16 · **Closed issues**: 3593 · **Open issues**: 333 · **Commits**: 13538
+- **Releases**: 8 · **Merged PRs**: 5285 · **Open PRs**: 17 · **Closed issues**: 3593 · **Open issues**: 335 · **Commits**: 13538
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 84 | 7 | 63 | 79 | 118 |
-| last60d | 2026-10-07 | 0 | 139 | 12 | 98 | 108 | 275 |
-| 90d | 2026-09-07 | 0 | 191 | 13 | 119 | 113 | 337 |
-| last180d | 2026-06-09 | 0 | 335 | 14 | 173 | 119 | 537 |
-| 360d | 2025-12-11 | 0 | 519 | 15 | 240 | 141 | 747 |
-| last720d | 2024-12-16 | 0 | 876 | 15 | 458 | 176 | 911 |
+| 30d | 2026-11-07 | 0 | 84 | 8 | 63 | 81 | 118 |
+| last60d | 2026-10-08 | 0 | 139 | 13 | 98 | 108 | 275 |
+| 90d | 2026-09-08 | 0 | 190 | 14 | 119 | 115 | 337 |
+| last180d | 2026-06-10 | 0 | 334 | 15 | 173 | 121 | 537 |
+| 360d | 2025-12-12 | 0 | 518 | 16 | 239 | 143 | 747 |
+| last720d | 2024-12-17 | 0 | 876 | 16 | 457 | 178 | 911 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Lean lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:49Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:37:45Z._
