@@ -14,11 +14,11 @@ x install Lean
 
 ## Code insight
 
-Total: **515,944** lines of code across **5071** files in the top 5 languages.
+Total: **515,964** lines of code across **5071** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 468,251 | 230,751 | 84,652 | 4491 |
+| CSharp | 468,271 | 230,760 | 84,655 | 4491 |
 | Python | 23,113 | 11,520 | 7,629 | 540 |
 | Xml | 19,009 | 186 | 4 | 7 |
 | MsBuild | 2,284 | 0 | 1 | 23 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.0.1` (2017-08-08)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 22,924 · **Forks**: 5,501 · **Open issues**: 3,928 · **Contributors**: 244
+- **Stars**: 22,933 · **Forks**: 5,507 · **Open issues**: 3,930 · **Contributors**: 244
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 5285 · **Open PRs**: 17 · **Closed issues**: 3593 · **Open issues**: 335 · **Commits**: 13538
+- **Releases**: 8 · **Merged PRs**: 5286 · **Open PRs**: 24 · **Closed issues**: 3596 · **Open issues**: 334 · **Commits**: 13539
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 84 | 8 | 63 | 81 | 118 |
-| last60d | 2026-10-08 | 0 | 139 | 13 | 98 | 108 | 275 |
-| 90d | 2026-09-08 | 0 | 190 | 14 | 119 | 115 | 337 |
-| last180d | 2026-06-10 | 0 | 334 | 15 | 173 | 121 | 537 |
-| 360d | 2025-12-12 | 0 | 518 | 16 | 239 | 143 | 747 |
-| last720d | 2024-12-17 | 0 | 876 | 16 | 457 | 178 | 911 |
+| 30d | 2026-11-08 | 0 | 85 | 15 | 66 | 80 | 120 |
+| last60d | 2026-10-09 | 0 | 139 | 19 | 101 | 106 | 277 |
+| 90d | 2026-09-09 | 0 | 190 | 21 | 119 | 114 | 339 |
+| last180d | 2026-06-11 | 0 | 333 | 22 | 174 | 120 | 539 |
+| 360d | 2025-12-13 | 0 | 519 | 23 | 242 | 142 | 749 |
+| last720d | 2024-12-18 | 0 | 876 | 23 | 459 | 177 | 912 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Lean lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:37:45Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:23:37Z._
