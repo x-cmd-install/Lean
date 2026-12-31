@@ -26,12 +26,12 @@ x install Lean
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.2 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 11/27 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,22 +47,22 @@ x install Lean
 
 ## 流行度
 
-- **Star**: 23,225 · **Fork**: 5,589 · **开放 issue**: 4,021 · **贡献者**: 251
+- **Star**: 23,239 · **Fork**: 5,597 · **开放 issue**: 4,022 · **贡献者**: 251
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 5345 · **开放 PR**: 12 · **已关闭 issue**: 3636 · **开放 issue**: 385 · **提交数**: 13598
+- **发布数**: 8 · **已合并 PR**: 5345 · **开放 PR**: 12 · **已关闭 issue**: 3635 · **开放 issue**: 387 · **提交数**: 13598
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 67 | 5 | 32 | 73 | 123 |
-| last60d | 2026-10-31 | 0 | 153 | 6 | 115 | 137 | 311 |
-| 90d | 2026-10-01 | 0 | 209 | 8 | 142 | 162 | 405 |
-| last180d | 2026-07-03 | 0 | 350 | 10 | 207 | 171 | 601 |
-| 360d | 2026-01-04 | 0 | 543 | 11 | 270 | 191 | 821 |
-| last720d | 2025-01-09 | 0 | 910 | 11 | 480 | 228 | 945 |
+| 30d | 2026-12-01 | 0 | 64 | 5 | 32 | 74 | 123 |
+| last60d | 2026-11-01 | 0 | 153 | 6 | 115 | 139 | 311 |
+| 90d | 2026-10-02 | 0 | 207 | 8 | 142 | 164 | 405 |
+| last180d | 2026-07-04 | 0 | 350 | 10 | 207 | 173 | 601 |
+| 360d | 2026-01-05 | 0 | 539 | 11 | 269 | 193 | 821 |
+| last720d | 2025-01-10 | 0 | 908 | 11 | 478 | 230 | 941 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ Lean 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:41:43Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:40:02Z._
