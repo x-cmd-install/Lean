@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.4.0.1"
   latestRelease: "v2.4.0.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:03:31Z
+  collectedAt: 2027-01-02T07:24:04Z
 timeline:
   created: 2014-11-28
   lastCommit: 2026-12-30
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2017-08-08
   lastPrerelease: 
 popularity:
-  star: 23253
+  star: 23271
   watcher: 494
-  fork: 5599
+  fork: 5605
   release: 8
   contributor: 251
   pullRequest: 6363
-  issue: 4022
+  issue: 4023
 language:
   C#: 35582894
   Python: 2018565
@@ -34,63 +34,63 @@ language:
 totalBytes: 37676249
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 58
+    mergedPR: 57
     openPR: 5
-    closedIssue: 32
-    openIssue: 73
+    closedIssue: 29
+    openIssue: 72
     commit: 123
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 152
+    mergedPR: 151
     openPR: 6
-    closedIssue: 112
-    openIssue: 137
+    closedIssue: 111
+    openIssue: 138
     commit: 311
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 207
     openPR: 8
-    closedIssue: 142
-    openIssue: 163
+    closedIssue: 141
+    openIssue: 164
     commit: 405
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 350
+    mergedPR: 348
     openPR: 10
-    closedIssue: 207
-    openIssue: 173
+    closedIssue: 205
+    openIssue: 174
     commit: 601
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 532
+    mergedPR: 528
     openPR: 11
-    closedIssue: 267
+    closedIssue: 266
     openIssue: 193
     commit: 821
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 908
     openPR: 11
     closedIssue: 477
-    openIssue: 230
+    openIssue: 231
     commit: 939
 total:
   release: 8
   mergedPR: 5345
   openPR: 12
   closedIssue: 3635
-  openIssue: 387
+  openIssue: 388
   commit: 13598
 ---
 path: /home/runner/.x-repo/github.com/QuantConnect/Lean
-collectedAt: 2027-01-01T08:03:55Z
+collectedAt: 2027-01-02T07:24:39Z
 loc:
   CSharp:
     code: 472712
